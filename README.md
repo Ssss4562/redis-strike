@@ -12,6 +12,8 @@ replication-вектора нужен `gcc` на машине атакующег
 ## Запуск
 
 ```bash
+git clone https://github.com/Ssss4562/redis-strike
+cd redis-strike
 python3 redis_strike.py
 ```
 
