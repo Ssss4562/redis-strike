@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+loot/
+exploits/.venv/
+exploits/**/__pycache__/
